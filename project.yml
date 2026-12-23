@@ -26,8 +26,10 @@ targets:
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         SUFeedURL: $(UPDATE_FEED_URL)
         SUPublicEDKey: URQV1JOmUEMuRhI4XD1JrAEakiSLcWo2qc+7UgjOeq8=
-        SUScheduledCheckInterval: 172800
+        SUScheduledCheckInterval: 21600
         SUEnableAutomaticChecks: true
+        # Yeni sürüm sorulmadan iner, uygulama kapanınca kurulur (UpdateController).
+        SUAutomaticallyUpdate: true
         LSMinimumSystemVersion: $(MACOSX_DEPLOYMENT_TARGET)
         LSApplicationCategoryType: public.app-category.utilities
     dependencies:
@@ -45,6 +47,6 @@ targets:
         # Info.plist elle (info.properties); üretilen plist CFBundleName'i PRODUCT_NAME ile ezer.
         GENERATE_INFOPLIST_FILE: NO
         SWIFT_VERSION: "6.0"
-        MARKETING_VERSION: "0.1.2"
-        CURRENT_PROJECT_VERSION: "5"
+        MARKETING_VERSION: "0.1.3"
+        CURRENT_PROJECT_VERSION: "6"
         UPDATE_FEED_URL: https:/$()/github.com/Melbergmbk/etodo/releases/latest/download/appcast.xml

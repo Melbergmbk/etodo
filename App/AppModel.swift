@@ -316,7 +316,7 @@ final class AppModel {
         NSWorkspace.shared.activateFileViewerSelecting([FileManager.default.fileExists(atPath: folder.path) ? folder : Self.supportFolder])
     }
 
-    private func showToast(_ text: String) {
+    func showToast(_ text: String) {
         toastTask?.cancel()
         toast = text
         toastTask = Task { [weak self] in

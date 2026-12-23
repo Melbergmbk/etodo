@@ -123,7 +123,11 @@ Desteklenmiyor; bunları kullanıyorsan Instagram'a bir kez Chrome, Safari ya da
 Etodo hem kendisini hem indirme araçlarını güncel tutar.
 
 ### Etodo'nun kendisi
-Yeni sürüm çıkınca bir pencere açılır ve pencerenin sağ üstünde küçük bir **Yeni sürüm** rozeti belirir. Beklemeden bakmak için menüden **Etodo › Güncellemeleri Kontrol Et…**
+Yeni sürüm arka planda kendiliğinden iner; hazır olunca Etodo haber verir ve **uygulamayı kapattığında** kurulur. Beklemek istemezsen sağ üstteki **Yeni sürüm** rozetine tıkla, **Şimdi güncelle**'ye bas. Süren bir indirme yarıda kesilmez.
+
+> Güncellemelerin kurulabilmesi için Etodo **Uygulamalar** klasöründe olmalı.
+>
+> 0.1.2 ya da daha eski bir sürümdeysen bir kereliğine açılan pencereden güncellemen ya da [son sürümü indirip](https://github.com/Melbergmbk/etodo/releases/latest/download/Etodo.dmg) Uygulamalar'daki Etodo'nun üzerine sürüklemen gerekir; sonrası kendiliğinden olur.
 
 ### İndirme araçları
 yt-dlp ve diğer araçlar arka planda kendiliğinden güncellenir. Durumlarını **Ayarlar › Araçlar**'da görebilirsin.

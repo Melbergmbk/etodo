@@ -12,7 +12,10 @@ struct EtodoApp: App {
     var body: some Scene {
         Window(AppIdentity.displayName, id: "main") {
             RootView(model: model, updates: updates)
-                .onAppear { delegate.model = model }
+                .onAppear {
+                    delegate.model = model
+                    updates.start(model: model)
+                }
         }
         .windowResizability(.contentSize)
         .commands {

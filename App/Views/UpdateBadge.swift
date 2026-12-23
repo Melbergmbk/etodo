@@ -19,6 +19,8 @@ struct UpdateBadge: View {
         case .updateAvailable:
             Button(action: updates.checkForUpdates) {
                 Label("Yeni sürüm", systemImage: "arrow.triangle.2.circlepath")
+                    // Araç çubuğu etiketi yalnız simgeye indirger; yazı da görünsün.
+                    .labelStyle(.titleAndIcon)
                     .font(.system(size: 11, weight: .semibold))
                     .foregroundStyle(Color.accentColor)
                     .padding(.horizontal, 9)

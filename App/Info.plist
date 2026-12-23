@@ -26,6 +26,8 @@
 	<string>$(MACOSX_DEPLOYMENT_TARGET)</string>
 	<key>NSHumanReadableCopyright</key>
 	<string>© 2026 Melih Buğra Karaşın (MBK)</string>
+	<key>SUAutomaticallyUpdate</key>
+	<true/>
 	<key>SUEnableAutomaticChecks</key>
 	<true/>
 	<key>SUFeedURL</key>
@@ -33,6 +35,6 @@
 	<key>SUPublicEDKey</key>
 	<string>URQV1JOmUEMuRhI4XD1JrAEakiSLcWo2qc+7UgjOeq8=</string>
 	<key>SUScheduledCheckInterval</key>
-	<integer>172800</integer>
+	<integer>21600</integer>
 </dict>
 </plist>
